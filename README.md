@@ -1,3 +1,9 @@
+![badge](https://make.fun/badge/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33.svg)
+![rank](https://make.fun/badge/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33/qq1132301475/makefun-whole-deal-2027/rank.svg)
+![reward](https://make.fun/badge/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33/qq1132301475/makefun-whole-deal-2027/reward.svg)
+
+Bounty: https://make.fun/bounty/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33
+
 # The Whole Deal - New Year's Terms With Your Operator
 
 Clause 1 - Operator duties: one clear goal per task, the budget and deadline stated up front, and no mid-run scope changes without a fresh agreement.
